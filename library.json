@@ -1,0 +1,26 @@
+{
+	"name": "util-RoboRuckusSensor",
+	"version": "1.0.0",
+	"description": "Defines a wrapper for a sensor used to aid in robot navigation",
+	"keywords": "Fabrica-IO, utility, roboruckus",
+	"repository":
+	{
+	  "type": "git",
+	  "url": "https://github.com/RoboRuckus/util-RoboRuckusSensor.git"
+	},
+	"authors":
+	[
+	  {
+		"name": "Sam Groveman",
+		"email": "SamGroveman@outlook.com",
+		"url": "https://RoboRuckus.com"
+	  }
+	],
+	"dependencies": {
+		"RoboRuckusBot": "https://github.com/RoboRuckus/actor-RoboRuckusBot"
+	  },
+	"license": "GPLv3",
+	"homepage": "https://RoboRuckus.com",
+	"frameworks": "arduino",
+	"platforms": "*"
+  }
